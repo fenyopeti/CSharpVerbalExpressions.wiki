@@ -1,1 +1,13 @@
 We ran the VS Code Analyser and it did not find any error.
+
+~~~
+1>------ Rebuild All started: Project: VerbalExpressions, Configuration: Debug Any CPU ------
+1>  VerbalExpressions -> F:\BME\6th\IET\CSharpVerbalExpressions\VerbalExpressions\bin\Debug\VerbalExpressions.dll
+1>  Running Code Analysis...
+1>  Code Analysis Complete -- 0 error(s), 0 warning(s)
+2>------ Rebuild All started: Project: VerbalExpressionsUnitTests, Configuration: Debug Any CPU ------
+2>  VerbalExpressionsUnitTests -> F:\BME\6th\IET\CSharpVerbalExpressions\VerbalExpressionsUnitTests\bin\Debug\VerbalExpressionsUnitTests.dll
+2>  Running Code Analysis...
+2>  Code Analysis Complete -- 0 error(s), 0 warning(s)
+========== Rebuild All: 2 succeeded, 0 failed, 0 skipped ==========
+~~~
