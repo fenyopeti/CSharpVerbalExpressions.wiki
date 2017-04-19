@@ -1,4 +1,4 @@
-# Static analysis using Visual Studio's Code Analizer
+### Static analysis using Visual Studio's Code Analizer
 
 Running Analyze/Run Code Analysis/On Solution on Visual Studio 2015 Community edition gives the following output:
 ~~~
