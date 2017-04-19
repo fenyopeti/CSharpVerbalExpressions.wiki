@@ -1,0 +1,1 @@
+Futtatuk Visual Studioban a Coda Analysert és nem talált hibát a solutionre.
