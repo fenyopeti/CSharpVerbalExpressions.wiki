@@ -1,1 +1,1 @@
-We ran the VS Code Analyser and it did not found any error.
+We ran the VS Code Analyser and it did not find any error.
