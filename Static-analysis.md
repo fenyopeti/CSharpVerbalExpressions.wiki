@@ -14,3 +14,6 @@ Running Analyze/Run Code Analysis/On Solution on Visual Studio 2015 Community ed
 ~~~
 
 Visual Studio 2017 Enterprise edition gives the same output.
+
+###Conclusion
+The project not only doesn't have any errors, but the authors have taken their time to develop it in such a sophisticated way, that it doesn't have any warnings either. This implies that their skills are outstanding in the community.
