@@ -1,6 +1,7 @@
 # Welcome to the CSharpVerbalExpressions wiki!
 
-This repository is a homework for our [university course](https://www.mit.bme.hu/oktatas/targyak/vimiac04). If you would like to know more about it, feel free to contact our lecturers (see contact info at the link above).
+
+We are the group that calls themselves commit-me-bro, and this repository is a homework for our [university course](https://www.mit.bme.hu/oktatas/targyak/vimiac04). If you would like to know more about it, feel free to contact our lecturers (see contact info at the link above).
 
 ## Tasks
 * [Static code analysis](https://github.com/fenyopeti/CSharpVerbalExpressions/wiki/Static-analysis) (using Visual Studio's code analizer)
