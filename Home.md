@@ -5,5 +5,5 @@ We are the group that calls themselves commit-me-bro, and this repository is a h
 
 ## Tasks
 * [Static code analysis](https://github.com/fenyopeti/CSharpVerbalExpressions/wiki/Static-analysis) (using Visual Studio's code analizer)
-* Continous Integration (using Travis) [![Build Status](https://travis-ci.org/fenyopeti/CSharpVerbalExpressions.svg?branch=master)](https://travis-ci.org/fenyopeti/CSharpVerbalExpressions)
+* [Continous Integration](https://github.com/fenyopeti/CSharpVerbalExpressions/wiki/Continous-integration) (using Travis) [![Build Status](https://travis-ci.org/fenyopeti/CSharpVerbalExpressions.svg?branch=master)](https://travis-ci.org/fenyopeti/CSharpVerbalExpressions)
 * Manual code review (using our eyes)
