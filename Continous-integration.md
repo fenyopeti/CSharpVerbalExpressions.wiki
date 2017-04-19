@@ -5,3 +5,5 @@ We have added our repo to [Travis](https://travis-ci.org/), and added a basic .y
 
     language: csharp 
     solution: VerbalExpressions.sln
+
+This resulted in a successful build on Travis. However, when we messed up one of the unit tests, the build was still successful, so we conclude that the unit tests were not run by Travis.
