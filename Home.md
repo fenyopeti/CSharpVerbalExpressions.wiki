@@ -11,3 +11,4 @@ We are the group that calls themselves commit-me-bro, and this repository is a h
 * [Manual code review](https://github.com/fenyopeti/CSharpVerbalExpressions/wiki/Manual-code-review) (using our eyes)
 
 ### Sprint 2
+* [Unit tests](https://github.com/fenyopeti/CSharpVerbalExpressions/wiki/Unit-tests)
