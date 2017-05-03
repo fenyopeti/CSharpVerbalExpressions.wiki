@@ -17,3 +17,14 @@ Visual Studio 2017 Enterprise edition gives the same output.
 
 ### SonarQube
 We have also run the SonarQube scanner. The results are avalibe [here](https://sonarqube.com/dashboard?id=VerbalExpressions). The original test has found 3 bugs and 5 smells, working on them right now.
+
+All bugs were "Provide an 'AssemblyVersion' attribute for this assembly." I have marked them false positive since the assembly version info is provided in the AssemblyInfo.cs file.
+
+One of the smells was "Implement 'IEquatable<Key>'". This suggests that since the Key class in RegexCache.cs has an Equals method, we might as well implement the interface which has this method. See 1190c8.
+
+Another smell was caused by a method overload with a default value hiding the original method:
+* Add(string value) {...}
+* Add(string value, bool sanitize = true) {...}
+Now, if a call Add("something"), which overload is called? Fortunately the first overload could be deleted (since it only called se second one) in 2dd89e.
+
+The remaining three smells suggest to make some field readonly. Fixed in 2a0f9ce.
