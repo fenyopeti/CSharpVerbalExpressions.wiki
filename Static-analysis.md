@@ -25,6 +25,6 @@ One of the smells was "Implement 'IEquatable<Key>'". This suggests that since th
 Another smell was caused by a method overload with a default value hiding the original method:
 * Add(string value) {...}
 * Add(string value, bool sanitize = true) {...}
-Now, if a call Add("something"), which overload is called? Fortunately the first overload could be deleted (since it only called se second one) in 2dd89e.
+Now, if a call Add("something"), which overload is called? Fortunately the first overload could be deleted (since it only called se second one) in 2dd89efc1a098b3800faafc19d3f9113a480b299 
 
 The remaining three smells suggest to make some field readonly. Fixed in 2a0f9ced922dfc7fe9a07d52e0f7cba61559a2f3
