@@ -20,13 +20,13 @@ We have also run the SonarQube scanner. The results are avalibe [here](https://s
 
 All bugs were "Provide an 'AssemblyVersion' attribute for this assembly." I have marked them false positive since the assembly version info is provided in the AssemblyInfo.cs file.
 
-One of the smells was "Implement 'IEquatable<Key>'". This suggests that since the Key class in RegexCache.cs has an Equals method, we might as well implement the interface which has this method. See https://github.com/fenyopeti/CSharpVerbalExpressions/commit/1190c89d45cfc735d1c19df5cb771c79e99a1cd1
+One of the smells was "Implement 'IEquatable<Key>'". This suggests that since the Key class in RegexCache.cs has an Equals method, we might as well implement the interface which has this method. See [this commit](https://github.com/fenyopeti/CSharpVerbalExpressions/commit/1190c89d45cfc735d1c19df5cb771c79e99a1cd1).
 
 Another smell was caused by a method overload with a default value hiding the original method:
 
 * Add(string value) {...}
 * Add(string value, bool sanitize = true) {...}
 
-Now, if a call Add("something"), which overload is called? Fortunately the first overload could be deleted (since it only called se second one) in commit 2dd89efc1a098b3800faafc19d3f9113a480b299
+Now, if a call Add("something"), which overload is called? Fortunately the first overload could be deleted (since it only called se second one) in [this commit](https://github.com/fenyopeti/CSharpVerbalExpressions/commit/2dd89efc1a098b3800faafc19d3f9113a480b299).
 
-The remaining three smells suggest to make some field readonly. Fixed in 2a0f9ced922dfc7fe9a07d52e0f7cba61559a2f3
+The remaining three smells suggest to make some field readonly. Fixed [here](https://github.com/fenyopeti/CSharpVerbalExpressions/commit/2a0f9ced922dfc7fe9a07d52e0f7cba61559a2f3).
