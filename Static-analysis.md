@@ -1,4 +1,4 @@
-### Static analysis using Visual Studio's Code Analizer
+### Visual Studio's Code Analizer
 
 Running Analyze/Run Code Analysis/On Solution on Visual Studio 2015 Community edition gives the following output:
 ~~~
@@ -15,5 +15,5 @@ Running Analyze/Run Code Analysis/On Solution on Visual Studio 2015 Community ed
 
 Visual Studio 2017 Enterprise edition gives the same output.
 
-### Using SonarQube
+### SonarQube
 We have also run the SonarQube scanner. The results are avalibe [here](https://sonarqube.com/dashboard?id=VerbalExpressions). The original test has found 3 bugs and 5 smells, working on them right now.
