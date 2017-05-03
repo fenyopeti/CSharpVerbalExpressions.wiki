@@ -27,4 +27,4 @@ Another smell was caused by a method overload with a default value hiding the or
 * Add(string value, bool sanitize = true) {...}
 Now, if a call Add("something"), which overload is called? Fortunately the first overload could be deleted (since it only called se second one) in 2dd89e.
 
-The remaining three smells suggest to make some field readonly. Fixed in 2a0f9ced922dfc7fe9a07d52e0f7cba61559a2f3
+The remaining three smells suggest to make some field readonly. Fixed in 2a0f9c
