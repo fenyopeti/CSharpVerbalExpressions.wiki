@@ -20,7 +20,7 @@ We have also run the SonarQube scanner. The results are avalibe [here](https://s
 
 All bugs were "Provide an 'AssemblyVersion' attribute for this assembly." I have marked them false positive since the assembly version info is provided in the AssemblyInfo.cs file.
 
-One of the smells was "Implement 'IEquatable<Key>'". This suggests that since the Key class in RegexCache.cs has an Equals method, we might as well implement the interface which has this method. See 1190c8.
+One of the smells was "Implement 'IEquatable<Key>'". This suggests that since the Key class in RegexCache.cs has an Equals method, we might as well implement the interface which has this method. See https://github.com/fenyopeti/CSharpVerbalExpressions/commit/1190c89d45cfc735d1c19df5cb771c79e99a1cd1
 
 Another smell was caused by a method overload with a default value hiding the original method:
 * Add(string value) {...}
