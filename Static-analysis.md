@@ -15,5 +15,5 @@ Running Analyze/Run Code Analysis/On Solution on Visual Studio 2015 Community ed
 
 Visual Studio 2017 Enterprise edition gives the same output.
 
-### Conclusion
-The project not only doesn't have any errors, but the authors have taken their time to develop it in such a sophisticated way, that it doesn't have any warnings either. This implies that their skills are outstanding in the community.
+### Using SonarQube
+We have also run the SonarQube scanner. The results are avalibe [here](https://sonarqube.com/dashboard?id=VerbalExpressions). The original test has found 3 bugs and 5 smells, working on them right now.
